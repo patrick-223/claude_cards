@@ -1,0 +1,20 @@
+{
+  "claude_path": "/opt/homebrew/bin/claude",
+  "claude_timeout": 300,
+  "bing_api_key": "",
+  "image_field": "Lecture Notes",
+  "image_limit": 5,
+  "use_internal_browser": true,
+  "deck": "",
+  "num_cards": 5,
+  "note_type": "",
+  "tags": [],
+  "prefer_wa_sources": true,
+  "shortcut": "Ctrl+Alt+C",
+  "qbank_search_deck": "",
+  "features": {
+    "card_generation": true,
+    "qbank_mode": true,
+    "update_by_tag": true
+  }
+}

@@ -1,0 +1,1 @@
+{"config": {"claude_path": "/opt/homebrew/bin/claude", "deck": "Year 2, 3 & 4", "note_type": "AnKingOverhaul", "qbank_search_deck": "", "prefer_wa_sources": true, "num_cards": 5, "tags": [], "shortcut": "Ctrl+Alt+C", "features": {"card_generation": true, "qbank_mode": true}}}
